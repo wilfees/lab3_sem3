@@ -1,0 +1,5 @@
+if(EXISTS "/home/wilfee/proga/lab3s-main/build/arr_test[1]_tests.cmake")
+  include("/home/wilfee/proga/lab3s-main/build/arr_test[1]_tests.cmake")
+else()
+  add_test(arr_test_NOT_BUILT arr_test_NOT_BUILT)
+endif()

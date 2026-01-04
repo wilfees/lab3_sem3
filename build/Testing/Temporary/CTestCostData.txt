@@ -1,0 +1,212 @@
+arr_test_NOT_BUILT 0 0
+compl_test_NOT_BUILT 0 0
+dlist_test_NOT_BUILT 0 0
+hash_test_NOT_BUILT 0 0
+list_test_NOT_BUILT 0 0
+queue_test_NOT_BUILT 0 0
+stack_test_NOT_BUILT 0 0
+serialization_test_NOT_BUILT 0 0
+benchmark 1 4.18013
+spec_arg 1 0.926309
+spec_arg_verbosity 1 0.0191462
+benchmark_setup_teardown 1 0.933993
+min_time_flag_time 1 4.15822
+min_time_flag_iters 1 0.0168807
+filter_simple 1 0.0737652
+filter_simple_list_only 1 0.00579241
+filter_simple_negative 1 0.0480503
+filter_simple_negative_list_only 1 0.00494081
+filter_suffix 1 0.0736856
+filter_suffix_list_only 1 0.00530058
+filter_suffix_negative 1 0.0276747
+filter_suffix_negative_list_only 1 0.00648565
+filter_regex_all 1 0.0996571
+filter_regex_all_list_only 1 0.0056747
+filter_regex_all_negative 1 0.00534957
+filter_regex_all_negative_list_only 1 0.00563329
+filter_regex_blank 1 0.102419
+filter_regex_blank_list_only 1 0.00508109
+filter_regex_blank_negative 1 0.00590045
+filter_regex_blank_negative_list_only 1 0.0076472
+filter_regex_none 1 0.0058424
+filter_regex_none_list_only 1 0.005084
+filter_regex_none_negative 1 0.0940406
+filter_regex_none_negative_list_only 1 0.00645177
+filter_regex_wildcard 1 0.0568647
+filter_regex_wildcard_list_only 1 0.00465505
+filter_regex_wildcard_negative 1 0.0424941
+filter_regex_wildcard_negative_list_only 1 0.00532239
+filter_regex_begin 1 0.0831754
+filter_regex_begin_list_only 1 0.00531162
+filter_regex_begin_negative 1 0.0285614
+filter_regex_begin_negative_list_only 1 0.00549839
+filter_regex_begin2 1 0.0239502
+filter_regex_begin2_list_only 1 0.00620878
+filter_regex_begin2_negative 1 0.0737485
+filter_regex_begin2_negative_list_only 1 0.00561237
+filter_regex_end 1 0.0238116
+filter_regex_end_list_only 1 0.00635911
+filter_regex_end_negative 1 0.0743268
+filter_regex_end_negative_list_only 1 0.00619222
+options_benchmarks 1 5.41992
+basic_benchmark 1 0.894977
+repetitions_benchmark 1 0.204288
+diagnostics_test 1 0.058382
+skip_with_error_test 1 0.212156
+donotoptimize_test 1 0.0151566
+fixture_test 1 0.0686359
+register_benchmark_test 1 0.173716
+map_test 1 0.357829
+multiple_ranges_test 1 0.50239
+args_product_test 1 0.271604
+link_main_test 1 0.0405466
+reporter_output_test 1 0.950524
+templated_fixture_test 1 0.150065
+user_counters_test 1 0.42736
+perf_counters_test 1 0.0209247
+internal_threading_test 1 1.85763
+report_aggregates_only_test 1 0.13026
+display_aggregates_only_test 1 0.0681186
+user_counters_tabular_test 1 0.591116
+user_counters_thousands_test 1 0.108603
+memory_manager_test 1 0.0437811
+cxx03 1 0.171702
+complexity_benchmark 1 1.36793
+benchmark_gtest 1 0.00824135
+benchmark_name_gtest 1 0.0125447
+benchmark_random_interleaving_gtest 1 0.0121923
+commandlineflags_gtest 1 0.00866744
+statistics_gtest 1 0.00836619
+string_util_gtest 1 0.0164687
+perf_counters_gtest 1 0.00844479
+time_unit_gtest 1 0.00974174
+min_time_parse_gtest 1 0.00924996
+MyArrTest.Branch_CapacityAndShrink 1 0.0857658
+MyArrTest.Branch_EdgeCases 1 0.0036185
+MyArrTest.IO_Errors_Coverage 1 0.00456219
+MyArrTest.SaveAndLoad_HappyPath 1 0.0062716
+TreeTest.EmptySearchPrintRemove 1 0.0173393
+TreeTest.InsertRootAndDuplicate 1 0.00450042
+TreeTest.InsertLeftRightSearch 1 0.00478552
+TreeTest.DeleteLeaf 1 0.00424802
+TreeTest.DeleteNodeOneChild_LeftOnly 1 0.00596855
+TreeTest.DeleteNodeOneChild_RightOnly 1 0.00482776
+TreeTest.DeleteNodeTwoChildren 1 0.00412653
+TreeTest.RemoveMissing 1 0.00886175
+TreeTest.ClearTree 1 0.00394198
+TreeTest.PrintNonEmpty 1 0.00498147
+TreeTest.SaveLoadTextFile 1 0.00651305
+TreeTest.SaveLoadBinaryFile 1 0.00830596
+TreeTest.Coverage_Remove_Root_TwoChildren 1 0.00459452
+TreeTest.Coverage_Remove_Root_OneChild 1 0.0048369
+TreeTest.Coverage_Remove_NotExists_And_Empty 1 0.00661304
+TreeTest.Coverage_Insert_Duplicates 1 0.0060328
+TreeTest.Coverage_IO_Errors 1 0.00551379
+TreeTest.LoadFromEmptyFiles 1 0.00523861
+DListTest.Branch_Killer 1 0.0150255
+DListTest.Coverage_Empty_Ops 1 0.00405702
+DListTest.Coverage_SingleElement_Transitions 1 0.00585018
+DListTest.Coverage_AddBefore_AddAfter_Complex 1 0.0061143
+DListTest.Coverage_DelByVal_Branches 1 0.00580555
+DListTest.Coverage_DelAfter_DelBefore_Boundary 1 0.0038359
+DListTest.Coverage_IO 1 0.00586547
+HashTest.OpenHash_Insert_Update_DeletedSlot 1 0.0167842
+HashTest.OpenHash_FindErase_NotFound 1 0.00851193
+HashTest.OpenHash_FullTable 1 0.00502125
+HashTest.ChainHash_InsertUpdate 1 0.00569237
+HashTest.ChainHash_CollisionsAndErase 1 0.00402166
+HashTest.ChainHash_ShowEmpty 1 0.0081746
+HashTest.ChainHash_SaveLoad 1 0.00746869
+HashTest.OpenHash_SaveLoad 1 0.00882396
+HashTest.LoadFromBadFile 1 0.00691579
+HashTest.parse_cmd_CorrectSplits 1 0.00648446
+HashTest.parse_cmd_LeadingSpaces 1 0.00935952
+HashTest.ChainHash_Collision_DeleteMiddle 1 0.00841061
+HashTest.ChainHash_UpdateValue 1 0.00564525
+HashTest.ChainHash_EmptyOps 1 0.00826896
+HashTest.OpenHash_TableFull_WrapAround 1 0.00707728
+HashTest.OpenHash_Deleted_Reuse 1 0.010301
+HashTest.OpenHash_Loop_NotFound 1 0.00616776
+HashTest.Hash_IO_Errors 1 0.00624522
+HashTest.Hash_Cmd_Parse 1 0.0049104
+HashTest.hash_man_scripted 1 0.00883817
+MyListTest.Branch_Deletions 1 0.02003
+MyListTest.Branch_AdvancedOps 1 0.00465761
+MyListTest.AddBeforeHeadValue 1 0.00521886
+MyListTest.AddAfterNotFound 1 0.00508289
+MyListTest.DelByValueEmpty 1 0.00373464
+MyListTest.DelTailMultiple 1 0.00394768
+MyListTest.Coverage_EmptyPrints 1 0.00718585
+MyListTest.Coverage_DelHeadEmpty 1 0.00546084
+MyListTest.Coverage_Serialization_Fail 1 0.00395497
+MyListTest.Coverage_Load_Corrupted 1 0.00679249
+MyListTest.Coverage_Delete_From_Empty 1 0.00540261
+MyListTest.Coverage_Add_EdgeCases 1 0.00419644
+MyListTest.Coverage_Delete_Head_Tail_SingleElement 1 0.00562763
+MyListTest.Coverage_DelByValue_Cases 1 0.00380964
+MyListTest.Coverage_DelAfter_DelBefore 1 0.0064061
+MyListTest.Coverage_IO_Failures 1 0.00458682
+MyListTest.Coverage_Load_Overwrite 1 0.00530122
+ListTest.BranchBooster_ComplexConditions 1 0.00438823
+DestructorTest.MyListCleanup 1 0.00710256
+QueueTest.Branch_Coverage 1 0.0141951
+QueueTest.BranchBooster_PopEmpty 1 0.003747
+QueueTest.SaveAndLoadFile 1 0.010132
+QueueTest.LoadFromBadFile 1 0.0121597
+QueueTest.TruncatedFile 1 0.0042845
+QueueTest.Coverage_EmptyOps 1 0.0038704
+QueueTest.Coverage_FullCycle 1 0.00451087
+QueueTest.Coverage_IO 1 0.00707783
+DestructorTest.QueueCleanup 1 0.0037279
+StackTest.Branch_Coverage 1 0.0247496
+StackTest.Branch_Killer_And_Extras 1 0.00463471
+StackTest.SaveAndLoadFile 1 0.00530544
+StackTest.LoadFromBadFile 1 0.00431474
+StackTest.Coverage_EmptyOps 1 0.00341276
+StackTest.Coverage_IO 1 0.0038088
+DestructorTest.StackCleanup 1 0.00528164
+Проверка данных...- Индекс 0: Москва (Ожидалось: Москва) 1 0.00661014
+Проверка данных...- Индекс 1: Лондон (Ожидалось: Лондон) 1 0.0050338
+Проверка данных...- Индекс 3: Париж (Ожидалось: Париж) 1 0.00460247
+Проверка данных...- Индекс 0: Москва (Ожидалось: Москва) 1 0.00487209
+Проверка данных...- Индекс 1: Лондон (Ожидалось: Лондон) 1 0.0047826
+Проверка данных...- Индекс 3: Париж (Ожидалось: Париж) 1 0.00447739
+Проверка наличия значений...- Найдено: Берлин 1 0.00637658
+Проверка наличия значений...- Найдено: Мадрид 1 0.009375
+Проверка наличия значений...- Найдено: Рим 1 0.00543578
+Проверка наличия значений...- Найдено: Берлин 1 0.00947692
+Проверка наличия значений...- Найдено: Мадрид 1 0.00968206
+Проверка наличия значений...- Найдено: Рим 1 0.00756111
+Проверка наличия значений...- Найдено: Пекин 1 0.0144053
+Проверка наличия значений...- Найдено: Сеул 1 0.00542609
+Проверка наличия значений...- Найдено: Бангкок 1 0.00860463
+Проверка наличия значений...- Найдено: Пекин 1 0.00614675
+Проверка наличия значений...- Найдено: Сеул 1 0.00823856
+Проверка наличия значений...- Найдено: Бангкок 1 0.0107307
+Проверка порядка (LIFO)...- Pop 1: Копенгаген (Ожидалось: Копенгаген) 1 0.00779413
+Проверка порядка (LIFO)...- Pop 2: Стокгольм (Ожидалось: Стокгольм) 1 0.00932582
+Проверка порядка (LIFO)...- Pop 3: Осло (Ожидалось: Осло) 1 0.0111207
+Проверка порядка (LIFO)...- Pop 1: Копенгаген (Ожидалось: Копенгаген) 1 0.0119458
+Проверка порядка (LIFO)...- Pop 2: Стокгольм (Ожидалось: Стокгольм) 1 0.0051465
+Проверка порядка (LIFO)...- Pop 3: Осло (Ожидалось: Осло) 1 0.00911439
+Проверка порядка (FIFO)...- Pop 1: Дели (Ожидалось: Дели) 1 0.00848375
+Проверка порядка (FIFO)...- Pop 2: Мумбаи (Ожидалось: Мумбаи) 1 0.0123334
+Проверка порядка (FIFO)...- Pop 3: Калькутта (Ожидалось: Калькутта) 1 0.005832
+Проверка порядка (FIFO)...- Pop 1: Дели (Ожидалось: Дели) 1 0.00914661
+Проверка порядка (FIFO)...- Pop 2: Мумбаи (Ожидалось: Мумбаи) 1 0.00436095
+Проверка порядка (FIFO)...- Pop 3: Калькутта (Ожидалось: Калькутта) 1 0.00437476
+ Поиск узлов...- 50 найдено 1 0.0104562
+ Поиск узлов...- 30 найдено 1 0.00787357
+ Поиск узлов...- 70 найдено 1 0.0129837
+Поиск узлов...- 50 найдено 1 0.00967754
+Поиск узлов...- 30 найдено 1 0.0104974
+Поиск узлов...- 70 найдено 1 0.00499937
+ Проверка значений...- key1 -> value1 1 0.00389427
+ Проверка значений...- key2 -> value2 1 0.00424237
+ Проверка значений...- key1 -> value1 1 0.00781133
+ Проверка значений...- key2 -> value2 1 0.0133128
+Проверка значений...- k1 -> v1 1 0.00811025
+Проверка значений...- k2 -> v2 1 0.00874309
+Проверка значений...- k1 -> v1 1 0.00933073
+Проверка значений...- k2 -> v2 1 0.00591546
+---
